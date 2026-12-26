@@ -6,15 +6,18 @@
 
 ### Comprendre ses cours de Master de A à Z.
 
-![Version](https://img.shields.io/badge/version-0.17.0-3F7D74?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-0.91.0-3F7D74?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-5B7FA6?style=for-the-badge&logo=windows&logoColor=white)
+![Android](https://img.shields.io/badge/Android-10%20et%20plus-8A6FA8?style=for-the-badge&logo=android&logoColor=white)
 ![Hors ligne](https://img.shields.io/badge/fonctionne-hors%20ligne-C8795A?style=for-the-badge)
 
 ### ⬇️ Télécharger
 
-**[💼 Version portable (6,0 Mo)](https://github.com/DEMBELE-ALHASSANE/Telechargements/releases/download/maitrise-v0.17.0/Maitrise-v0.17.0-portable.exe)** · sans installation, même sur clé USB
+**[💼 Version portable (7,6 Mo)](https://github.com/DEMBELE-ALHASSANE/Telechargements/releases/download/maitrise-v0.91.0/Maitrise-v0.91.0-portable.exe)** · sans installation, même sur clé USB
 
-**[📦 Installateur (3,2 Mo)](https://github.com/DEMBELE-ALHASSANE/Telechargements/releases/download/maitrise-v0.17.0/Maitrise_0.17.0_x64-setup.exe)** · avec raccourci dans le menu Démarrer
+**[📦 Installateur (4,8 Mo)](https://github.com/DEMBELE-ALHASSANE/Telechargements/releases/download/maitrise-v0.91.0/Maitrise_0.91.0_x64-setup.exe)** · avec raccourci dans le menu Démarrer
+
+**[📱 Application Android (3,5 Mo)](https://github.com/DEMBELE-ALHASSANE/Telechargements/releases/download/maitrise-v0.91.0/Maitrise-v0.91.0.apk)** · téléphone et tablette, Android 10 ou plus
 
 </div>
 
@@ -42,13 +45,14 @@ Chaque notion devient une **enquête** : une situation de la vraie vie, une exp�
 
 | | |
 |---|---|
-| 🗺️ **32 niveaux** | Répartis en 8 saisons, des bases (Σ, e, ln, dérivée, intégrale) jusqu'au théorème central limite |
-| 🧪 **32 laboratoires visuels** | Curseurs, simulations et graphiques animés : on voit la loi des grands nombres se produire sous ses yeux |
-| ♾️ **45 générateurs d'exercices** | Chaque exercice est unique, avec indice, correction et décomposition pas à pas |
-| ⚖️ **Mode Jury** | 129 questions d'oral sur 43 notions : défendre, trouver l'erreur, trouver le contre-exemple, expliquer à voix haute |
-| 🌙 **Rituel du soir** | 3 exercices ciblés sur les notions les plus fragiles, en 10 minutes |
+| 🗺️ **399 niveaux** | 8 modules : statistiques et probabilités, algorithmique, bases de données, apprentissage automatique, analyse de données, programmation Python, réseaux, programmation linéaire |
+| 🧪 **Plus de 140 laboratoires, 347 exercices de code** | Curseurs, simulations et graphiques animés ; en bases de données, on écrit son propre SQL et PL/SQL et il s'exécute pour de vrai |
+| ♾️ **158 générateurs d'exercices** | Chaque exercice est unique, avec indice, correction et décomposition pas à pas |
+| 📝 **112 sujets d'examen** | Au format des vrais contrôles, avec corrigé détaillé |
+| ⚖️ **Mode Jury** | 385 questions d'oral sur 129 notions : défendre, trouver l'erreur, trouver le contre-exemple, expliquer à voix haute |
+| 🌙 **Rituel du soir** | 3 exercices ciblés sur les notions les plus fragiles, en 10 minutes, avec rappel sur le téléphone |
 | 📈 **Suivi de progression** | Maîtrise notion par notion, série de jours, prochaines révisions |
-| 📖 **Glossaire au survol** | Chaque mot technique s'explique en passant la souris dessus |
+| 📖 **Glossaire** | Chaque mot technique s'explique : en passant la souris dessus, ou en le touchant sur téléphone |
 
 ## 🖼️ Aperçu
 
@@ -65,14 +69,14 @@ Chaque notion devient une **enquête** : une situation de la vraie vie, une exp�
 
 1. Clique sur **💼 Version portable** en haut de cette page.
 2. Si ton navigateur signale un fichier « rarement téléchargé » : sur **Edge**, clique sur **⋯** puis **Conserver** ; sur **Chrome**, clique sur **Conserver**.
-3. Ouvre ton dossier **Téléchargements** et double-clique sur le fichier `Maitrise-v0.17.0-portable.exe`.
+3. Ouvre ton dossier **Téléchargements** et double-clique sur le fichier `Maitrise-v0.91.0-portable.exe`.
 4. Si Windows affiche « Windows a protégé votre ordinateur » : clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Ce message apparaît parce que le logiciel n'est pas encore signé numériquement.
 5. C'est prêt 🎉 Astuce : copie le fichier sur ton Bureau ou sur une clé USB pour le relancer facilement.
 
 ### Option B · Installateur 📦 (idéal pour tous les jours)
 
 1. Clique sur **📦 Installateur** en haut de cette page.
-2. Double-clique sur le fichier `Maitrise_0.17.0_x64-setup.exe` (même message Windows possible : **Informations complémentaires** → **Exécuter quand même**).
+2. Double-clique sur le fichier `Maitrise_0.91.0_x64-setup.exe` (même message Windows possible : **Informations complémentaires** → **Exécuter quand même**).
 3. Clique sur **Suivant**, puis **Installer**, puis **Terminer**. Aucun droit administrateur n'est demandé.
 4. Lance **Maîtrise** depuis le menu Démarrer.
 
@@ -84,7 +88,12 @@ Chaque notion devient une **enquête** : une situation de la vraie vie, une exp�
 
 ## 📱 Installer sur Android
 
-🚧 **En préparation.** L'application Android n'est pas encore disponible. Dès qu'elle sera prête, son fichier `.apk` apparaîtra sur cette page avec son guide d'installation pas à pas.
+1. Sur ton téléphone, touche **📱 Application Android** en haut de cette page.
+2. Ouvre le fichier téléchargé. La première fois, Android demande d'autoriser l'installation depuis ton navigateur : touche **Paramètres**, active l'autorisation, puis reviens en arrière.
+3. Touche **Installer**, puis **Ouvrir**. Si Play Protect pose une question, choisis **Installer quand même** : l'application ne vient pas du Play Store.
+4. Les nouvelles versions arrivent ensuite toutes seules dans l'application.
+
+**Déjà commencé sur ordinateur ?** Sur l'ordinateur : **Progrès → Enregistrer ma progression**. Envoie-toi le fichier, puis ouvre-le avec Maîtrise sur le téléphone. Les deux progressions s'additionnent.
 
 ## ❓ Questions fréquentes
 
@@ -92,14 +101,22 @@ Chaque notion devient une **enquête** : une situation de la vraie vie, une exp�
 |---|---|
 | Faut-il Internet ? | Non. Tout fonctionne hors ligne. |
 | La version portable ne s'ouvre pas ? | Sur certains anciens Windows 10, il manque le composant Microsoft WebView2 : utilise l'installateur, qui l'ajoute tout seul (Internet nécessaire une seule fois). |
-| Où est enregistrée ma progression ? | Sur l'ordinateur utilisé. Sur un autre PC, la progression repart de zéro. |
+| Où est enregistrée ma progression ? | Sur l'appareil utilisé. Pour passer d'un appareil à l'autre : page **Progrès**, carte « Ordinateur et téléphone ». |
 | Portable ou installateur ? | Portable pour essayer ou pour une clé USB, installateur pour l'utiliser tous les jours. |
-| Ça marche sur Mac ou téléphone ? | Pas encore : Windows 10 et 11 pour l'instant. La version Android est en préparation. |
+| Ça marche sur Mac ou téléphone ? | Oui sur Android 10 ou plus. Pas encore sur Mac et iPhone. |
 
 ## 🆕 Journal des versions
 
 | Version | Nouveautés |
 |---|---|
+| **0.91** | 🗄️ Bases de données avancées refaites entièrement : 13 étapes dans l'ordre, PL/SQL et déclencheurs pas à pas, 41 examens, guide « par quoi commencer », mémo dans l'ordre du cours |
+| **0.90** | 📱 Première version Android. Progression transférable entre ordinateur et téléphone, dessins de réseaux et de bases de données corrigés, mode sombre plus lisible |
+| **0.23 à 0.89** | 📚 Algorithmique complète, bases de données avec ateliers SQL et PL/SQL qui s'exécutent, réseaux, Python, apprentissage automatique, analyse de données, programmation linéaire, et 81 sujets d'examen corrigés |
+| **0.22** | 🧮 Nouveau module Algorithmique avancée (chapitres 1 et 2) : algorithme, problème, complexité, O/Ω/Θ, opérations, boucles, récursivité, cas, classes, préparation à l'examen — 10 niveaux avec labos à défis, exercices infinis, 27 questions de jury et blocs de pseudo-code |
+| **0.21** | 🗺️ Nouvelle carte des modules : cartes compactes avec progression et bouton « Continuer », page Parcours par module avec les saisons en grille dépliable |
+| **0.20.1** | 🔍 Contrôle visuel automatique des 89 niveaux (grand et petit écran) : 2 étiquettes de graphiques corrigées |
+| **0.20** | 🚀 Deux nouvelles saisons : Processus et simulation (Markov, loi stationnaire, Poisson, Monte-Carlo) et Ouverture vers le Master 2 (Hoeffding, entropie et KL, Lasso, MCMC, séries temporelles, inférence causale) — 10 niveaux avec labos à défis, exercices infinis et 30 questions de jury |
+| **0.18** | 📈 Nouvelle saison Régression et modèles : régression linéaire, tests et R², régression logistique, ACP, validation croisée — 5 niveaux avec labos, exercices infinis et 15 questions de jury |
 | **0.17** | 🔮 Nouvelle saison Bayésien et non paramétrique : statistique bayésienne, lois conjuguées, répartition empirique et QQ-plot, estimation de densité, bootstrap et permutation — 5 niveaux avec labos, exercices infinis et 15 questions de jury |
 | **0.16** | ⚖️ Nouvelle saison Tests statistiques : principe d'un test, p-valeur, Neyman-Pearson, tests usuels, khi-deux, tests multiples — 6 niveaux avec labos, exercices infinis et 18 questions de jury |
 | **0.15** | 🕵️ Nouvelle saison Estimation : modèle statistique, biais et risque, méthode des moments, maximum de vraisemblance, information de Fisher et Cramér-Rao, EMV pour n grand — 6 niveaux avec labos, exercices infinis et 18 questions de jury ; légendes des formules mieux affichées |
@@ -121,7 +138,7 @@ Chaque notion devient une **enquête** : une situation de la vraie vie, une exp�
 
 ## 🔭 Prochainement
 
-- 📚 **Les autres modules du Master** : bases de données avancées, algorithmique avancée, programmation Python, analyse de données, apprentissage automatique, réseaux avancés, droit du numérique
+- 📚 **Le dernier module du semestre** : droit du numérique et protection des données
 - 🚗 **ParcAuto** : logiciel de gestion de parc automobile, bientôt téléchargeable ici
 
 ---
